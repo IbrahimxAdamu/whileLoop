@@ -1,0 +1,8 @@
+C:\Users\DELL\source\repos\loopexample2\loopexample2\bin\Debug\loopexample2.exe.config
+C:\Users\DELL\source\repos\loopexample2\loopexample2\bin\Debug\loopexample2.exe
+C:\Users\DELL\source\repos\loopexample2\loopexample2\bin\Debug\loopexample2.pdb
+C:\Users\DELL\source\repos\loopexample2\loopexample2\obj\Debug\loopexample2.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\loopexample2\loopexample2\obj\Debug\loopexample2.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\loopexample2\loopexample2\obj\Debug\loopexample2.exe
+C:\Users\DELL\source\repos\loopexample2\loopexample2\obj\Debug\loopexample2.pdb
+C:\Users\DELL\source\repos\loopexample2\loopexample2\obj\Debug\loopexample2.exe.config
